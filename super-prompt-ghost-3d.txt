@@ -1,0 +1,585 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    🎃 SUPER PROMPT - GHOST PORTFOLIO 3D 🎃
+                    Para generar una landing page con fantasma tierno
+                         Estilo WebGL + Dark Theme + Efecto WOW
+═══════════════════════════════════════════════════════════════════════════════
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                         CONTEXTO Y OBJETIVO                                    ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+Quiero que diseñes la interfaz completa de una landing page personal / portfolio 
+muy moderna, inspirada en webs de desarrolladores WebGL como "David Heckhoff – 
+Web Developer (WebGL & Node.js)", pero con un estilo propio, NO una copia literal.
+
+═══════════════════════════════════════════════════════════════════════════════
+                         🌑 CARACTERÍSTICAS DEL ESTILO
+═══════════════════════════════════════════════════════════════════════════════
+
+▸ TEMA OSCURO PROFUNDO
+  - Fondo casi negro o gris antracita (#0a0a0f, #12121a)
+  - Degradados sutiles y brillos tipo neón
+  - Sensación de profundidad infinita
+
+▸ FANTASMA 👻 TIERNÍSIMO 3D (protagonista)
+  - Adorable, simpático, NADA terrorífico
+  - Formas redondeadas y suaves
+  - Ojos grandes y expresivos con brillos
+  - Transparencia luminosa tipo "gelatina de luz"
+  - Funciona como mascota de la marca
+
+▸ EFECTO "WOW" VISUAL
+  - Sensación de profundidad 3D real
+  - Movimiento fluido y orgánico
+  - Tecnología avanzada palpable
+  - Cada interacción debe sorprender
+
+▸ TIPOGRAFÍA
+  - Sans-serif moderna (Inter / Space Grotesk / Outfit)
+  - Jerarquía clara con distintos pesos
+  - Tracking ligeramente abierto para títulos
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                           🎨 PALETA DE COLORES                                 ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────┬─────────────────────────────────────────────────────────────┐
+│ ELEMENTO        │ COLORES                                                      │
+├─────────────────┼─────────────────────────────────────────────────────────────┤
+│ Fondo principal │ #0a0a0f (negro azulado profundo)                            │
+│ Fondo secundario│ #12121a, #1a1a2e (grises oscuros con tinte azul)           │
+│ Acento primario │ #00d4ff, #00fff7 (cian neón)                                │
+│ Acento secundario│ #8b5cf6, #a855f7 (violeta/púrpura)                         │
+│ Acento terciario │ #3b82f6, #60a5fa (azul eléctrico)                          │
+│ Texto principal │ #ffffff, #f8fafc (blanco puro)                              │
+│ Texto secundario│ #94a3b8, #64748b (gris claro)                               │
+│ Fantasma        │ Blanco luminoso con matices azulados/morados                │
+│ Brillos/Glow    │ Cian y violeta con opacidad reducida                        │
+└─────────────────┴─────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+                         📐 ESTRUCTURA DE LA PÁGINA
+═══════════════════════════════════════════════════════════════════════════════
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                            🏠 HERO PRINCIPAL                                   │
+│                           (Pantalla completa)                                  │
+└───────────────────────────────────────────────────────────────────────────────┘
+
+ESCENARIO 3D:
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│     ✨ ·    ·       ·    ✨        ·     ✨    ·       ·                    │
+│   ·    ┌───────────────────────────────┐    ·     ✨                        │
+│  ✨    │                               │         ·                         │
+│   ·    │     👻 FANTASMA 3D            │   ✨     ·                         │
+│        │     (Flotando en el centro)   │                                   │
+│   ·    │     Iluminación volumétrica   │        ·                          │
+│  ✨    │     Brillos y sombras         │    ✨                             │
+│        │                               │                                   │
+│   ·    └───────────────────────────────┘    ·                              │
+│        ·    ✨       ·      ·    ✨     ·        ✨    ·                     │
+│                                                                             │
+│  ═══════════════════════════════════════════════════════════════════════   │
+│                                                                             │
+│     HOLA, SOY [NOMBRE]                                                      │
+│     ─────────────────────────────────────                                   │
+│     Creo experiencias web 3D interactivas con un fantasma muy tierno 👻     │
+│                                                                             │
+│     ┌──────────────┐    ┌──────────────┐                                    │
+│     │ Ver proyectos│    │  Contactar   │                                    │
+│     └──────────────┘    └──────────────┘                                    │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+DETALLES DEL HERO:
+
+▸ FANTASMA 3D:
+  - Posición: Centro o ligeramente desplazado a un lado
+  - Iluminación volumétrica con brillos suaves
+  - Sombras dinámicas para sensación de 3D real
+  - Efecto paralaje: la "cámara" se mueve con el ratón
+
+▸ PARTÍCULAS FLOTANTES:
+  - Puntos de luz diminutos
+  - Pequeñas estelas de energía
+  - Humo suave y etéreo
+  - Todo moviéndose lentamente
+
+▸ TEXTO:
+  - Título principal grande (clamp de 3rem a 6rem)
+  - Subtítulo con peso lighter
+  - Animación de entrada (fade up + blur)
+
+▸ BOTONES CTA:
+  - Bordes redondeados (border-radius: 12px)
+  - Gradiente sutil en hover
+  - Micro-animaciones: escala, brillo, resplandor neón
+  - Cursor personalizado al hover
+
+───────────────────────────────────────────────────────────────────────────────
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                         ⚡ SECCIÓN HABILIDADES / SKILLS                        │
+└───────────────────────────────────────────────────────────────────────────────┘
+
+PRESENTACIÓN: Tarjetas limpias con iconos minimalistas
+
+┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐
+│                 │  │                 │  │                 │  │                 │
+│   ◇ WebGL       │  │   ◇ Animaciones │  │   ◇ Node.js     │  │   ◇ React/Vue   │
+│   & Three.js    │  │   3D tiempo     │  │   & Real-time   │  │   Interfaces    │
+│                 │  │   real          │  │                 │  │   reactivas     │
+│  ▓▓▓▓▓▓▓▓░░░   │  │  ▓▓▓▓▓▓░░░░░   │  │  ▓▓▓▓▓▓▓░░░░   │  │  ▓▓▓▓▓░░░░░░   │
+│                 │  │                 │  │                 │  │                 │
+└─────────────────┘  └─────────────────┘  └─────────────────┘  └─────────────────┘
+
+EFECTOS DE TARJETAS:
+▸ Micro-efecto 3D al hover (tilt con transform: perspective)
+▸ Sombra dinámica que se mueve con el cursor
+▸ Borde con gradiente animado (border-image o pseudo-elemento)
+▸ Iconos con glow suave
+
+───────────────────────────────────────────────────────────────────────────────
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                       🚀 SECCIÓN PROYECTOS DESTACADOS                          │
+└───────────────────────────────────────────────────────────────────────────────┘
+
+LAYOUT: Grid responsivo o carrusel horizontal
+
+┌────────────────────────────────┐  ┌────────────────────────────────┐
+│  ┌──────────────────────────┐  │  │  ┌──────────────────────────┐  │
+│  │                          │  │  │  │                          │  │
+│  │     CAPTURA PROYECTO     │  │  │  │     CAPTURA PROYECTO     │  │
+│  │        (3D Mockup)       │  │  │  │        (3D Mockup)       │  │
+│  │                          │  │  │  │                          │  │
+│  └──────────────────────────┘  │  │  └──────────────────────────┘  │
+│                                │  │                                │
+│  NOMBRE DEL PROYECTO           │  │  OTRO PROYECTO                 │
+│  Breve descripción en una      │  │  Descripción corta del         │
+│  frase impactante.             │  │  proyecto destacado.           │
+│                                │  │                                │
+│  [WebGL] [3D] [Three.js]       │  │  [React] [Node.js] [Socket]    │
+│                                │  │                                │
+└────────────────────────────────┘  └────────────────────────────────┘
+
+EFECTOS HOVER:
+▸ Zoom suave (scale: 1.02)
+▸ Parallax sutil con desplazamiento
+▸ Brillo/glow alrededor de la tarjeta
+▸ Overlay con gradiente que aparece
+
+───────────────────────────────────────────────────────────────────────────────
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                            👤 SECCIÓN "SOBRE MÍ"                               │
+└───────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                          ┌───────────┐                                      │
+│                          │    👻     │  ← Fantasma en pose diferente       │
+│                          │ (sentado/ │    (leyendo código, apoyado)        │
+│                          │  relajado)│                                      │
+│                          └───────────┘                                      │
+│                                                                             │
+│   ┌─────────────────────────────────────────────────────────────────────┐   │
+│   │                                                                     │   │
+│   │  Soy desarrollador creativo especializado en experiencias 3D       │   │
+│   │  interactivas para la web. Me apasiona fusionar código y arte      │   │
+│   │  para crear momentos digitales que sorprenden.                     │   │
+│   │                                                                     │   │
+│   │  📍 Ubicación | 🎯 Enfoque 3D | ✨ Proyectos interactivos          │   │
+│   │                                                                     │   │
+│   └─────────────────────────────────────────────────────────────────────┘   │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+───────────────────────────────────────────────────────────────────────────────
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                      📬 SECCIÓN CONTACTO / CTA FINAL                           │
+└───────────────────────────────────────────────────────────────────────────────┘
+
+FONDO: Degradado más brillante que el resto (transición suave)
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│              ¿LISTO PARA CREAR ALGO MÁGICO EN 3D?                           │
+│              ─────────────────────────────────                              │
+│              Trabajemos juntos en tu próximo proyecto.                      │
+│                                                                             │
+│              ┌─────────────────────────────┐                                │
+│              │    ✉ CONTACTAR              │                                │
+│              └─────────────────────────────┘                                │
+│                                                                             │
+│              ◇ GitHub    ◇ LinkedIn    ◇ X/Twitter                          │
+│                                                                             │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+ICONOS REDES:
+▸ Estilo minimal y monocromático
+▸ Hover con color neón (cian/violeta)
+▸ Tamaño consistente (24px)
+
+═══════════════════════════════════════════════════════════════════════════════
+                         👻 DETALLES DEL FANTASMA 3D
+═══════════════════════════════════════════════════════════════════════════════
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                            FORMA GENERAL                                       ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+        ╭─────────────────────────────────────────────────────────╮
+        │                                                         │
+        │              ╭─────────────────────╮                    │
+        │             ╱                       ╲                   │
+        │            │   ●     ●    (ojos)    │                   │
+        │            │         ω     (boca)   │                   │
+        │             ╲                       ╱                   │
+        │              ╰─────────────────────╯                    │
+        │                    ╲   ╱                                │
+        │              ∿∿∿∿∿∿∿∿∿∿∿∿ (cola ondulante)              │
+        │                                                         │
+        ╰─────────────────────────────────────────────────────────╯
+
+▸ Silueta clásica de fantasma, PERO redondeada y suave
+▸ Sin picos agresivos ni bordes afilados
+▸ Proporciones tipo "chibi" o "kawaii"
+▸ La "cola" debe tener movimiento ondulante
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                            EXPRESIÓN                                           ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+▸ OJOS:
+  - Grandes, brillantes, estilo anime/kawaii
+  - Pupila con reflejo de luz (specular highlight)
+  - Parpadeo ocasional (cada 3-5 segundos)
+  - Pueden seguir el cursor del ratón
+
+▸ BOCA:
+  - Sonrisa suave y amigable
+  - Pequeña, tipo "w" o "ω"
+  - Puede animarse para expresar alegría
+
+▸ CEJAS (opcional):
+  - Muy sutiles, curvadas hacia arriba
+  - Transmiten expresividad extra
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                            TEXTURA Y MATERIALES                                ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+▸ ASPECTO TRANSLÚCIDO:
+  - Como si fuera de luz suave o gelatina luminosa
+  - Efecto subsurface scattering (SSS)
+  - Opacidad ~70-85%
+  - Borde con glow suave
+
+▸ COLORES:
+  - Cuerpo: Blanco luminoso (#f8fafc)
+  - Matices: Azulados (#e0f2fe) y morados (#f3e8ff) en bordes
+  - Glow interior: Cian muy suave
+
+▸ MATERIALES (para Three.js):
+  - MeshPhysicalMaterial con transmisión
+  - clearcoat para brillo sutil
+  - emissiveIntensity baja para el glow interno
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                          ANIMACIONES DEL FANTASMA                              ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+PRIMARIAS (siempre activas):
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ▸ FLOTAR ARRIBA/ABAJO                                                       │
+│   - Movimiento sinusoidal suave                                             │
+│   - Amplitud: 10-20px                                                       │
+│   - Duración: 2-3 segundos por ciclo                                        │
+│                                                                             │
+│ ▸ COLA ONDULANTE                                                            │
+│   - Movimiento de onda tipo "sine wave"                                     │
+│   - Aplicar a los vértices inferiores                                      │
+│   - Frecuencia diferente al flotar para naturalidad                        │
+│                                                                             │
+│ ▸ RESPIRACIÓN (opcional)                                                    │
+│   - Escala muy sutil (1.0 → 1.02)                                           │
+│   - Solo en el cuerpo principal                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+INTERACTIVAS (basadas en usuario):
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ▸ SEGUIR EL CURSOR CON LOS OJOS                                             │
+│   - Los ojos miran hacia la posición del ratón                              │
+│   - Movimiento restringido (no 360°)                                        │
+│   - Easing suave                                                            │
+│                                                                             │
+│ ▸ REACCIONAR AL SCROLL                                                      │
+│   - El fantasma "saluda" al hacer scroll                                    │
+│   - Cambia de pose ligeramente                                              │
+│   - Puede aparecer/desaparecer con transición                               │
+│                                                                             │
+│ ▸ PARPADEO ALEATORIO                                                        │
+│   - Cada 3-5 segundos                                                       │
+│   - Duración: 150-200ms                                                     │
+│                                                                             │
+│ ▸ GUIÑO OCASIONAL                                                           │
+│   - 1 ojo se cierra completamente                                           │
+│   - Ocurre raramente (cada 10-15 segundos)                                  │
+│   - Acompañado de movimiento de mano (si las tiene)                         │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+ESPECIALES (momentos únicos):
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ▸ AL HACER CLICK EN ÉL                                                      │
+│   - "Se asusta" ligeramente (se hace más pequeño y rebota)                  │
+│   - O cambia de color momentáneamente                                       │
+│   - Emite partículas de su alrededor                                        │
+│                                                                             │
+│ ▸ AL ESTAR INACTIVO                                                         │
+│   - Después de 30s sin interacción                                          │
+│   - Bosteza o se duerme                                                     │
+│   - Zzz flotando alrededor                                                  │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                         🎭 POSES DEL FANTASMA                                  ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+HERO:        Flotando neutral, mirando al usuario
+SKILLS:      Asomando desde una esquina de las tarjetas
+PROYECTOS:   "Señalando" o mirando hacia los proyectos
+SOBRE MÍ:    Sentado/relajado, quizás con una laptop pequeña
+CONTACTO:    Saludando con una mano (o con toda la cola)
+
+═══════════════════════════════════════════════════════════════════════════════
+                         🎬 DIRECCIÓN DE ARTE
+═══════════════════════════════════════════════════════════════════════════════
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                            SENSACIÓN GENERAL                                   ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+▸ FUTURISTA + CUTE
+  - Tecnología de vanguardia con personalidad amigable
+  - No es frío ni intimidante
+  - El fantasma humaniza la experiencia técnica
+
+▸ DEMO TÉCNICA DE ALTA CALIDAD
+  - Sensación de portfolio de creative coder
+  - Cada detalle demuestra habilidad técnica
+  - WebGL/Three.js usado de forma significativa
+
+▸ TOQUE DE VIDEOJUEGO
+  - Interacciones lúdicas
+  - Feedback visual satisfactorio
+  - Gamificación sutil (¿easter eggs?)
+
+▸ MOTION DESIGN PROFESIONAL
+  - Timing perfecto en animaciones
+  - Easings naturales (cubic-bezier, elastic)
+  - Composición visual cuidada
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                         ELEMENTOS VISUALES CLAVE                               ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+▸ PROFUNDIDAD
+  - Capas múltiples (background, midground, foreground)
+  - Niebla/atmósfera en el fondo
+  - Elementos con diferentes niveles de blur
+
+▸ ILUMINACIÓN
+  - Luces puntuales de colores (cian, violeta)
+  - Sombras suaves
+  - Volumetric lighting en el fantasma
+
+▸ MOVIMIENTO
+  - Todo tiene micro-movimientos
+  - Parallax en scroll y mouse
+  - Transiciones fluidas entre estados
+
+▸ BALANCE
+  - Mucho efecto visual PERO contenido legible
+  - El fantasma no eclipsa la información
+  - Accesibilidad: texto con suficiente contraste
+
+═══════════════════════════════════════════════════════════════════════════════
+                         ⚙️ ASPECTOS TÉCNICOS
+═══════════════════════════════════════════════════════════════════════════════
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                         STACK RECOMENDADO                                      ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+▸ 3D / WEBGL:
+  - Three.js (core)
+  - React Three Fiber (si usas React)
+  - @react-three/drei (helpers)
+  - @react-three/postprocessing (efectos)
+
+▸ UI / FRONTEND:
+  - React 18+ o Vue 3
+  - Framer Motion (animaciones UI)
+  - Tailwind CSS (estilos rápidos)
+
+▸ FANTASMA 3D:
+  Opción A: Modelo creado en Blender (GLTF)
+  Opción B: Procedural con geometrías Three.js
+  Opción C: Spline (spline.design) exportado
+
+▸ PERFORMANCE:
+  - requestAnimationFrame optimizado
+  - Lazy loading del canvas 3D
+  - Reducir calidad en móviles
+  - Usar GPU para partículas (BufferGeometry)
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                         OPTIMIZACIONES                                         ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+▸ DESKTOP:
+  - Calidad completa
+  - Todas las partículas
+  - Sombras y post-procesado
+
+▸ MOBILE:
+  - Reducir partículas a 50%
+  - Desactivar sombras
+  - Post-procesado mínimo
+  - Animaciones más simples
+
+▸ ACCESIBILIDAD:
+  - prefers-reduced-motion: desactivar animaciones
+  - Contraste suficiente en textos
+  - Navegación por teclado
+  - Alt text en elementos visuales
+
+═══════════════════════════════════════════════════════════════════════════════
+                         🎯 MICRO-INTERACCIONES ADICIONALES
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 1. CURSOR PERSONALIZADO                                                     │
+│    - Círculo pequeño con trail                                              │
+│    - Cambia de tamaño al hover sobre elementos clickeables                  │
+│    - El fantasma "mira" hacia el cursor                                     │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 2. PARTÍCULAS INTERACTIVAS                                                  │
+│    - Al mover el ratón, las partículas cercanas se alejan suavemente        │
+│    - Efecto de "repulsión" sutil                                            │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 3. SCROLL PROGRESS INDICATOR                                                │
+│    - Barra en un lateral que muestra progreso                               │
+│    - El fantasma "viaja" con ella                                           │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 4. LOADING SCREEN                                                           │
+│    - El fantasma aparece mientras carga                                     │
+│    - Animación divertida (girando, flotando)                                │
+│    - Barra de progreso estilizada                                           │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 5. EASTER EGG                                                               │
+│    - Si haces click 5 veces en el fantasma, cambia de color                 │
+│    - O aparece un "modo fiesta" con más partículas                          │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 6. SECCIONES "VIVAS"                                                        │
+│    - Al hacer scroll, elementos entran con stagger                          │
+│    - El fantasma reacciona a cada sección                                   │
+│    - Fondo cambia sutilmente de tono                                        │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 7. SONIDO (OPCIONAL)                                                        │
+│    - Click suave en botones                                                 │
+│    - "Boing" al interactuar con el fantasma                                 │
+│    - Toggle para activar/desactivar                                         │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+                         📝 TEXTO DE EJEMPLO
+═══════════════════════════════════════════════════════════════════════════════
+
+HERO:
+"Título: Hola, soy [Nombre] 👻"
+"Subtítulo: Creo experiencias web 3D interactivas que cobran vida"
+"CTA 1: Ver proyectos"
+"CTA 2: Contactar"
+
+SKILLS:
+- WebGL & Three.js — "Escenas 3D inmersivas en el navegador"
+- Animaciones en tiempo real — "Movimiento fluido y natural"
+- Node.js & Real-time — "Experiencias conectadas y dinámicas"
+- React / Vue — "Interfaces reactivas y modernas"
+
+PROYECTOS (ejemplos):
+- "Ghostfolio" — Portfolio 3D interactivo con Three.js [WebGL] [React]
+- "Particle Universe" — Visualizador de partículas en tiempo real [WebGL] [GLSL]
+- "Neon Dreams" — Experiencia inmersiva con shaders custom [Three.js] [Shaders]
+
+SOBRE MÍ:
+"Desarrollador creativo especializado en experiencias 3D para la web. 
+Combino código y arte para crear interfaces que sorprenden y conectan.
+Ubicado en [Ciudad]. Disponible para proyectos freelance."
+
+CONTACTO:
+"Título: ¿Listo para crear algo mágico?"
+"Subtítulo: Hablemos de tu próximo proyecto 3D"
+
+═══════════════════════════════════════════════════════════════════════════════
+                         ✅ CHECKLIST FINAL
+═══════════════════════════════════════════════════════════════════════════════
+
+Antes de considerar completo el diseño, verificar:
+
+□ El fantasma es TIERNÍSIMO (no da miedo)
+□ El tema oscuro es elegante, no depresivo
+□ Hay al menos 3 efectos "wow" visibles
+□ Los textos son legibles sobre el fondo
+□ Las animaciones son suaves (60fps)
+□ El parallax funciona con mouse y scroll
+□ Los botones tienen micro-interacciones
+□ El diseño es responsivo
+□ La performance es aceptable
+□ Se mantiene coherencia visual en todas las secciones
+
+═══════════════════════════════════════════════════════════════════════════════
+                         🎨 RESULTADO ESPERADO
+═══════════════════════════════════════════════════════════════════════════════
+
+El resultado final debe transmitir:
+
+"Wow, esta web es diferente y está VIVA"
+
+▸ Profesional pero divertido
+▸ Técnico pero accesible  
+▸ Artístico pero funcional
+▸ Memorable pero usable
+
+Ideal para un desarrollador creativo / creative coder que quiere 
+demostrar habilidades en 3D, WebGL y tiempo real.
+
+═══════════════════════════════════════════════════════════════════════════════
+                         📌 NOTAS DE USO
+═══════════════════════════════════════════════════════════════════════════════
+
+Este prompt está optimizado para:
+▸ ChatGPT / Claude (para generar código)
+▸ V0.dev (para UI components + preview)
+▸ Figma AI (para diseño visual)
+▸ Framer AI (para landing completa)
+▸ Cursor / Windsurf (para implementación)
+
+Si necesitas adaptarlo a una herramienta específica, informa las 
+restricciones del formato y ajustaré el prompt.
+
+═══════════════════════════════════════════════════════════════════════════════
+                         👻 FIN DEL SUPER PROMPT
+═══════════════════════════════════════════════════════════════════════════════
+
+Creado con 💜 y mucho cariño para proyectos web increíbles.
+
+"El código es poesía, y el 3D es su ilustración" — Alguien, probablemente.
+
+═══════════════════════════════════════════════════════════════════════════════
